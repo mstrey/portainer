@@ -30,7 +30,7 @@ services:
       - "traefik.enable=true"
       - "traefik.http.services.${SERVICE}.loadbalancer.server.port=9000"
 
-      - "traefik.http.routers.${SERVICE}.rule=Host(`${SERVICE}.${DOMAIN}`)"
+      - "traefik.http.routers.${SERVICE}.rule=Host(`${SERVICE}-${SUBDOMAIN}.${DOMAIN}`)"
       - "traefik.http.routers.${SERVICE}.entrypoints=web"
       - "traefik.http.routers.portainer.middlewares=ssl-header"
 
