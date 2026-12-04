@@ -89,3 +89,4 @@ services:
 ```
 
 Se o `nginx` do portainer parar de responder ao curl e o status mudar para `unhealthy`, o Autoheal detectará a falha nos próximos 10 segundos e executará um `docker restart` no container automaticamente, registrando a ação nos logs.
+
